@@ -1,0 +1,13 @@
+# STM32CubeIDE / Keil build output
+Debug/
+Release/
+.settings/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+.DS_Store
+Thumbs.db
